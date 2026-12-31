@@ -1,1 +1,93 @@
-<h2>Welcom yakub mabudi<h2/>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Simple Smart M Pay helps make everyday payments easier to manage.">
+  <title>Simple Smart M Pay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Simple Smart M Pay home">
+      <span class="brand-icon" aria-hidden="true">M</span>
+      <span>Simple Smart <strong>M Pay</strong></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a class="nav-button" href="#get-started">Get started</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">PAYMENTS, MADE SIMPLE</p>
+        <h1>A smarter way to handle your everyday payments.</h1>
+        <p class="hero-description">
+          Keep your payment experience clear and convenient with Simple Smart M Pay.
+        </p>
+        <a class="primary-button" href="#get-started">Get started <span aria-hidden="true">→</span></a>
+        <p class="note">Simple tools for a more organized payment experience.</p>
+      </div>
+      <div class="visual" aria-label="Payment dashboard preview">
+        <div class="glow"></div>
+        <div class="payment-card">
+          <div class="card-top">
+            <span class="card-brand">M Pay</span>
+            <span class="card-dots" aria-hidden="true">••••</span>
+          </div>
+          <div class="card-label">YOUR PAYMENT SPACE</div>
+          <div class="card-bottom">
+            <span>Simple. Smart. Yours.</span>
+            <span class="card-mark" aria-hidden="true">✦</span>
+          </div>
+        </div>
+        <div class="floating-badge">
+          <span class="badge-icon" aria-hidden="true">✓</span>
+          <span><strong>Easy to use</strong><small>Designed for everyday</small></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <p class="eyebrow">MADE FOR YOU</p>
+      <h2>Less hassle. More clarity.</h2>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">↗</span>
+          <h3>Simple experience</h3>
+          <p>Find what you need with a clean, straightforward layout.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">◎</span>
+          <h3>Stay organized</h3>
+          <p>Keep payment-related tasks easy to follow.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">✦</span>
+          <h3>Made for everyday</h3>
+          <p>A friendly starting point for managing your payments.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="get-started" id="get-started">
+      <div>
+        <p class="eyebrow">SIMPLE SMART M PAY</p>
+        <h2>Make your next step a simple one.</h2>
+      </div>
+      <a class="primary-button" href="mailto:hello@example.com">Contact us <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer id="about">
+    <a class="brand" href="#">
+      <span class="brand-icon" aria-hidden="true">M</span>
+      <span>Simple Smart <strong>M Pay</strong></span>
+    </a>
+    <p>© 2026 Simple Smart M Pay</p>
+  </footer>
+</body>
+</html>
